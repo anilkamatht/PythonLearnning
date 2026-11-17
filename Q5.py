@@ -14,3 +14,9 @@ written in
 more than just one line
 """
 print("Hello, World!")
+
+"""
+Always believe in you
+Time is the greatest healer
+Time to play the game
+"""
