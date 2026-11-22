@@ -50,8 +50,35 @@ print(x)
 x **= 3
 print(x)
 
-x&=3
+x = 5
+x &= 3
 print(x)
+
+x = 5
+x |= 3
+print(x)
+
+x = 0
+x ^= 3
+print(x)
+
+x = 5
+x >>= 3
+print(x)
+
+#Python Ternary Operator
+num = 6
+
+x = "WEEKEND!" if num > 5 else "Workday"
+
+print(x)
+
+num = 6
+
+x = "Fri" if num == 5 else "Sat" if num == 6 else "Sun" if num == 7 else "weekday"
+
+print(x)
+
 
 
 
