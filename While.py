@@ -1,6 +1,6 @@
 # While loop = execute some code WHILE some condition remains true
 
-"""
+
 name = input("Enter your name: ")
 
 while name == "":
@@ -9,7 +9,7 @@ while name == "":
      print(f"Hello {name}")
      """
 
-"""
+
 age = int(input("Enter your age: "))
 
 while age < 0:
