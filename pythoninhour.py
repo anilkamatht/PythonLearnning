@@ -115,7 +115,7 @@ if has_ticket:
 else:
         print("You need to buy a ticket")
 
-"""
+
 
 # logical operators = evaluate multiple conditions (or, and, not)
 #                    or = at least one condition must be true
@@ -149,6 +149,31 @@ elif temp <= 0 and not is_sunny:
 elif  28 > temp > 0 and not is_sunny:
     print("It is WARM outside")
     print("It is Cloudy")
+
+
+# While loop = Used to repeat a block of code as long as a condition remains 'True'
+# We check the condition at the end of the loop
+
+#while 1 == 1:
+   # print("I am stuck in a loop!")
+
+
+name = input("Enter your name: ")
+
+while name == "":
+    name = input("Enter your name: ")
+
+age = int(input("Enter your age: "))
+
+while age < 0:
+    print("Age can't be less than 0")
+    age = int(input("Enter your age: "))
+
+print(f"Hello {name}!")
+print(f"You are {age} years old")
+
+"""
+
 
 
 
