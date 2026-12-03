@@ -172,7 +172,75 @@ while age < 0:
 print(f"Hello {name}!")
 print(f"You are {age} years old")
 
+
+# for loop = used to iterate over a sequence (string, list, tuple, set)
+#   repeat a block of code an exact amount of times
+
+#for i in range(1, 11, 2):
+ #   print(i)
+
+name = "Bro Code"
+
+for letter in name:
+    print(letter, end="-")
+
+import time
+
+for i in range(10, 0, -1):
+    print(i)
+    time.sleep(1)
+
+print("HAPPY NEW YEAR!")
+
+
+# List [] = mutable, most flexible
+# Tuple () = immutable,faster
+# set {} = mutable (add/remove), unordered, NO duplicates, best for membership testing
+
+# Lists
+fruits = ["apple", "orange", "banana", "coconut"]
+
+fruits[0] = "pineapple"
+
+fruits.append("mango")
+fruits.remove("banana")
+fruits.pop(1)
+fruits.clear()
+
+
+for fruit in fruits:
+   print(fruit, end=" ")
+
 """
+
+# Tuple
+# fruits = ("apple", "orange", "banana", "coconut")
+
+fruits = {"apple", "orange", "banana", "coconut"}
+
+fruit = input ("enter a fruit to search for: ")
+
+# fruits.add("mango")
+#fruits.remove("coconut")
+#fruits.clear()
+
+#for fruit in fruits:
+   #print(fruit, end=" ")
+if fruit in fruits:
+    print(f"{fruit} was found")
+else:
+    print(f"{fruit} was not found")
+
+
+
+
+
+
+
+
+
+
+
 
 
 
